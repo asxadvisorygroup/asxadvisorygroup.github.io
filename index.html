@@ -862,6 +862,12 @@ if("IntersectionObserver" in window){
     document.head.appendChild(sc);
     gtag('js',new Date());
     gtag('config',GA_ID,{anonymize_ip:true,page_location:location.href,page_title:document.title,language:lang()});
+    window._linkedin_partner_id='11597305';
+    window._linkedin_data_partner_ids=window._linkedin_data_partner_ids||[];
+    window._linkedin_data_partner_ids.push(window._linkedin_partner_id);
+    var li=document.createElement('script'); li.async=true;
+    li.src='https://snap.licdn.com/li.lms-analytics/insight.min.js';
+    document.head.appendChild(li);
   }
   function event(name,params){
     if(localStorage.getItem(KEY)!=='accepted')return;
